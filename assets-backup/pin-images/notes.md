@@ -1,0 +1,57 @@
+# Hinz Printables pin images
+
+All 51 JPEGs were verified at 1000x1500 pixels.
+
+| File | Size (pixels) |
+| --- | --- |
+| shenzhen-bw-01-pin.jpg | 1000x1500 |
+| shenzhen-bw-02-pin.jpg | 1000x1500 |
+| shenzhen-bw-03-pin.jpg | 1000x1500 |
+| shenzhen-bw-04-pin.jpg | 1000x1500 |
+| shenzhen-bw-05-pin.jpg | 1000x1500 |
+| shenzhen-bw-06-pin.jpg | 1000x1500 |
+| shenzhen-bw-07-pin.jpg | 1000x1500 |
+| shenzhen-bw-08-pin.jpg | 1000x1500 |
+| shenzhen-bw-09-pin.jpg | 1000x1500 |
+| shenzhen-bw-10-pin.jpg | 1000x1500 |
+| shenzhen-bw-11-pin.jpg | 1000x1500 |
+| shenzhen-bw-12-pin.jpg | 1000x1500 |
+| shenzhen-bw-13-pin.jpg | 1000x1500 |
+| shenzhen-bw-14-pin.jpg | 1000x1500 |
+| shenzhen-bw-15-pin.jpg | 1000x1500 |
+| shenzhen-bw-16-pin.jpg | 1000x1500 |
+| shenzhen-bw-17-pin.jpg | 1000x1500 |
+| shenzhen-bw-18-pin.jpg | 1000x1500 |
+| shenzhen-bw-19-pin.jpg | 1000x1500 |
+| shenzhen-bw-20-pin.jpg | 1000x1500 |
+| paris-bw-01-pin.jpg | 1000x1500 |
+| paris-bw-02-pin.jpg | 1000x1500 |
+| paris-bw-03-pin.jpg | 1000x1500 |
+| paris-bw-04-pin.jpg | 1000x1500 |
+| paris-bw-05-pin.jpg | 1000x1500 |
+| paris-bw-06-pin.jpg | 1000x1500 |
+| paris-bw-07-pin.jpg | 1000x1500 |
+| paris-bw-08-pin.jpg | 1000x1500 |
+| paris-bw-09-pin.jpg | 1000x1500 |
+| paris-bw-10-pin.jpg | 1000x1500 |
+| shenzhen-neon-01-pin.jpg | 1000x1500 |
+| shenzhen-neon-02-pin.jpg | 1000x1500 |
+| shenzhen-neon-03-pin.jpg | 1000x1500 |
+| shenzhen-neon-04-pin.jpg | 1000x1500 |
+| shenzhen-neon-05-pin.jpg | 1000x1500 |
+| shenzhen-neon-06-pin.jpg | 1000x1500 |
+| shenzhen-neon-07-pin.jpg | 1000x1500 |
+| shenzhen-neon-08-pin.jpg | 1000x1500 |
+| shenzhen-neon-09-pin.jpg | 1000x1500 |
+| shenzhen-neon-10-pin.jpg | 1000x1500 |
+| shenzhen-neon-11-pin.jpg | 1000x1500 |
+| shenzhen-neon-12-pin.jpg | 1000x1500 |
+| shenzhen-neon-13-pin.jpg | 1000x1500 |
+| shenzhen-neon-14-pin.jpg | 1000x1500 |
+| shenzhen-neon-15-pin.jpg | 1000x1500 |
+| shenzhen-neon-16-pin.jpg | 1000x1500 |
+| shenzhen-neon-17-pin.jpg | 1000x1500 |
+| shenzhen-neon-18-pin.jpg | 1000x1500 |
+| shenzhen-neon-19-pin.jpg | 1000x1500 |
+| shenzhen-neon-20-pin.jpg | 1000x1500 |
+| chore-chart-pin.jpg | 1000x1500 |
